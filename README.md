@@ -6,6 +6,7 @@ This project is developed  as part of an Agile Practical assignment to understan
 - Ayan Pathan
 - Sachin Ghule
 - Rushi Agre
+- Shahid Sayyad
   
 ## Tools used
 - GitHub
