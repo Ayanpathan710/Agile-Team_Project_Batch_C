@@ -17,3 +17,4 @@ This project is developed  as part of an Agile Practical assignment to understan
 ## Branching Strategy
 - main: stable code
 - feature branches: individual Features
+
