@@ -7,3 +7,12 @@ This project is developed  as part of an Agile Practical assignment to understan
 - Sachin Ghule
 - Rushi Agre
   
+## Tools used
+- GitHub
+- Agile Board
+- Markdown
+
+
+## Branching Strategy
+- main: stable code
+- feature branches: individual Features
